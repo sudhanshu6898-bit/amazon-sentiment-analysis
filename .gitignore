@@ -1,0 +1,6 @@
+data/Reviews.csv
+data/reviews_cleaned.csv
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
